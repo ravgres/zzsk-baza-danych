@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-12-12 — sesja obszaru 4 (przyczepy i biomechanika)
+- Obszar 4 wybrany jako najsłabiej pokryty: przed sesją 2 twierdzenia (F012, F013) i 2 źródła przeglądowe (S18, S19).
+- Nowe źródła: 17 (S68-S84).
+- Twierdzenia: nowe F046-F058 (13 rekordów; 2 contested: F050 i F051; 1 hypothesis: F058); uzupełnione F012 (źródła pierwotne S78-S80, claim_en) i F025 (S75).
+- Hipotezy: H1 (supporting i contradicting, test falsyfikacji przepisany bez zdublowanego zdania), H3 (supporting). Paradoks P6: dopisano S74 i S75.
+- Istotna zmiana wniosku: obciążenie mechaniczne często wywołuje u zdrowych odwracalny obrzęk szpiku w SIJ, naśladujący zapalenie. Zmiany strukturalne (nadżerki, tłuszcz) są swoiste dla axSpA. HLA-B27 zwiększa zmiany w SIJ w populacji tylko u mężczyzn (wynik sporny).
+- Napięcie: praca fizyczna i modele mysie wskazują, że obciążenie szkodzi, a RCT kontrolowanego wysiłku pokazuje spadek aktywności choroby.
+- Raport sesji: reports/sesja-2026-12-12-obszar-4.md.
+
 ## 2026-12-12 — sesja obszaru 9 (palenie i czynniki środowiskowe)
 - Obszar 9 wybrany jako najsłabiej pokryty: przed sesją 2 źródła (S36, S37) i 1 twierdzenie (F25), zero danych o środowisku poza paleniem.
 - Nowe źródła: 22 (S46-S67); uzupełniono rekordy S36 i S37 z raportu fundamentu (PMID/DOI zweryfikowane w PubMed).
