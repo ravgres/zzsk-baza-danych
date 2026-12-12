@@ -1,5 +1,15 @@
 # Changelog
 
+## 2026-12-13 — sesja obszaru 5 (infekcje i mimikra molekularna)
+- Obszar 5 wybrany zgodnie z rotacją (przed sesją 2 twierdzenia F014, F015 i 4 źródła S20-S25).
+- Zakres wyszukiwania: 2015-2026 (plus kotwice historyczne), bazy PubMed/PMC; DOI/PMID zweryfikowane w PubMed, weryfikacja na abstraktach oznaczona wprost w notes.
+- Nowe źródła: 12 (S85-S96).
+- Nowe twierdzenia: F059-F070 (12 rekordów; 1 contested: F069 Klebsiella; 1 speculation: F070 Chlamydia in silico; 1 very_low n=1: F062 anty-TRBV9).
+- Hipotezy: H2 wzmocniona (supporting dopisane F059-F063; test falsyfikacji uzupełniony o zastrzeżenie, że TRBV9 jest zbędny do rozpoznania antygenu — F063). H4 (Klebsiella) pozostaje weak (dopisane supporting F069, dowód tylko kliniczno-kontrolny). Paradoksy: P9 (dopisane S88, S89), P10 (dopisane S90, S95).
+- Istotna zmiana wniosku: wersja mimikry oparta na publicznych klonach TCR BV9-CDR3beta/AV21 ma teraz dowód strukturalny (Yang 2022) i proof-of-concept terapeutyczny n=1 (Britanova 2023), ale rozpoznanie antygenu nie wymaga TRBV9 (Paley 2024) i brak dowodu przyczynowego na poziomie populacji. "Jeden mikrob" (Klebsiella) pozostaje związkiem wyłącznie kliniczno-kontrolnym.
+- Napięcie: brak globalnego związku infekcja-ZZSK (Lindström 2016, OR 1,08), ale powtarzalny sygnał dla migdałków/dróg oddechowych i tonsilektomii (podgrupa biała, kohorta koreańska).
+- Raport sesji: reports/sesja-2026-12-13-obszar-5.md.
+
 ## 2026-12-12 — sesja obszaru 4 (przyczepy i biomechanika)
 - Obszar 4 wybrany jako najsłabiej pokryty: przed sesją 2 twierdzenia (F012, F013) i 2 źródła przeglądowe (S18, S19).
 - Nowe źródła: 17 (S68-S84).
