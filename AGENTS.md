@@ -1,6 +1,6 @@
 # Instrukcja dla kolejnego modelu / współpracownika
 
-Pracujesz nad bazą badań o ZZSK. Przeczytaj najpierw README.md, SCHEMA.md i METHODS.md oraz najnowszy raport w reports/ i ../przeglad-badan-zzsk-2026-12-12.md.
+Pracujesz nad bazą badań o ZZSK. Przeczytaj najpierw README.md, SCHEMA.md i METHODS.md oraz najnowszy raport w reports/ (fundament: reports/przeglad-badan-zzsk-2026-12-12.md) oraz rejestry data/claims.jsonl, data/sources.jsonl, data/hypotheses.jsonl i data/paradoxes.jsonl.
 
 ## Zadanie sesji
 Wybierz jeden obszar z dziesięciu w indeksie bazy, rotacyjnie, i pogłęb go o nowe, rzetelne badania. Nie dubluj źródeł S ani twierdzeń F.
@@ -12,10 +12,11 @@ Wybierz jeden obszar z dziesięciu w indeksie bazy, rotacyjnie, i pogłęb go o 
 4. Przy liczbach podaj populację, miarę efektu, przedział ufności i ograniczenia.
 5. Sprzeczne wyniki zachowuj oba, z metadanymi metody. Nie uśredniaj na siłę.
 6. Aktualizuj rejestr hipotez: co nowy dowód wzmacnia, co osłabia, jaki test by rozstrzygnął.
-7. Dopisz wpis do CHANGELOG.md z datą, obszarem i liczbą nowych źródeł.
-8. Raportuj właścicielowi tylko istotne zmiany wniosków, nie samą liczbę dodanych źródeł.
-9. Nic nie publikuj na blogu, w grupie ani na zewnątrz bez zgody właściciela.
-10. To nie jest porada medyczna. Nie formułuj zaleceń leczenia dla konkretnej osoby.
+7. Przed zakończeniem sesji uruchom `python3 tools/validate.py`; sesja z błędami walidacji nie jest gotowa.
+8. Dopisz wpis do CHANGELOG.md z datą, obszarem i liczbą nowych źródeł.
+9. Raportuj właścicielowi tylko istotne zmiany wniosków, nie samą liczbę dodanych źródeł.
+10. Nic nie publikuj na blogu, w grupie ani na zewnątrz bez zgody właściciela.
+11. To nie jest porada medyczna. Nie formułuj zaleceń leczenia dla konkretnej osoby.
 
 ## Format odpowiedzi sesji
 - Obszar, zakres dat wyszukiwania, bazy.
