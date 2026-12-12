@@ -36,7 +36,7 @@
 | S66 | Diao 2022, Front Med (wit. D) | MA | 10.3389/fmed.2022.972586 | 36091702 |
 | S67 | Chen 2022, Medicine (wit. D) | MA | 10.1097/MD.0000000000031764 | 36401455 |
 
-Uwaga do schematu: `study_type` nie ma wartości dla randomizacji mendlowskiej, ekologicznej ani case-crossover. S60 i S61 zapisano jako `case_control` (dane GWAS przypadek-kontrola), S64 jako `cross_sectional`, a S65 jako `case_control`. Szczegóły są w polu `population`. Do decyzji właściciela: czy rozszerzyć słownik w SCHEMA.md.
+Uwaga do schematu: słownik `study_type` rozszerzono w SCHEMA.md (zmiana po decyzji właściciela). S60 i S61 mają teraz `mendelian_randomization`, S64 `ecological`, S65 `case_crossover`.
 
 ## Twierdzenia
 - **F025** (uzupełniony z raportu, dodane S54): palenie wiąże się z kostnieniem, także w trakcie leczenia anty-TNF (aOR 1,69; 1,01-2,82).
@@ -70,7 +70,7 @@ Nie ogłaszamy nowego. Wzorzec F045 („środowisko modyfikuje przebieg, a nie i
 2. Czy rzucenie palenia spowalnia kostnienie? Potrzebne dane interwencyjne albo emulacja badania docelowego.
 3. Czy wpływ BMI zależy od klasy leku (TNFi vs IL-17i)? Potrzebna metaanaliza IPD z testem interakcji.
 4. MR inicjacji palenia dla ZZSK. W tej sesji nie znaleziono dedykowanej pracy.
-5. Do uzupełnienia w rejestrze: S01 i S02, do których odwołuje się F001, nie mają jeszcze rekordów w sources.jsonl.
+5. Rekordy S01-S45 uzupełniono w sources.jsonl. Korekty względem raportu fundamentu opisano w polu `notes` i w CHANGELOG.md.
 
 ## Następny obszar
 Proponowany obszar 4 (przyczepy i biomechanika): 2 źródła i bezpośrednie powiązanie z F037-F039 oraz testem H1. Alternatywa: obszar 5 (infekcje i mimikra), też z 2 źródłami.
