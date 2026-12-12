@@ -8,6 +8,21 @@
 - Istotna zmiana wniosku: obciążenie mechaniczne często wywołuje u zdrowych odwracalny obrzęk szpiku w SIJ, naśladujący zapalenie. Zmiany strukturalne (nadżerki, tłuszcz) są swoiste dla axSpA. HLA-B27 zwiększa zmiany w SIJ w populacji tylko u mężczyzn (wynik sporny).
 - Napięcie: praca fizyczna i modele mysie wskazują, że obciążenie szkodzi, a RCT kontrolowanego wysiłku pokazuje spadek aktywności choroby.
 - Raport sesji: reports/sesja-2026-12-12-obszar-4.md.
+## 2026-12-12 — weryfikacja źródeł S01-S45 i rozszerzenie słownika study_type
+- Przeniesienie korekt z commitu 1902c59 (nieaktualna gałąź PR #1) na aktualny main, bez nowych identyfikatorów.
+- SCHEMA.md: słownik study_type rozszerzony o case_crossover, ecological, mendelian_randomization, case_report, editorial, conference_abstract i secondary_source; opisano wartości access.
+- sources.jsonl:
+  - S01-S45: metadane zweryfikowane w PubMed (42 z 45; bez PMID pozostają S07 i S16 z czasopism nieindeksowanych oraz S25, źródło wtórne). Tytuły, rok, czasopismo i DOI wzięto z PubMed; puste pola uzupełniono (PMID 33, study_type 36); adresy z serwisów zewnętrznych zastąpiono adresami PubMed; notatki dopisano do istniejących.
+  - S60 i S61 przeklasyfikowane na mendelian_randomization, S64 na ecological, S65 na case_crossover.
+- Korekty błędów raportu fundamentu (raport bez zmian, szczegóły w notes):
+  - S20: czasopismo Rheum Dis Clin North Am.
+  - S21: Microb Pathog 2018.
+  - S24: wersja z PubMed, Dokl Biochem Biophys 2025; DOI 10.47360/... dotyczy osobnej publikacji.
+  - S17: przegląd z 2007 r., nie badanie ATLAS (PMID 16802350).
+  - S25: źródło wtórne, pierwotne Taurog 2009 (PMID 19565478).
+  - S13, S29, S38, S39: identyfikacja pracy pierwotnej; S38 i S39 prawdopodobna, nie pewna.
+- Wnioski bez zmian. Do sprawdzenia w źródłach pierwotnych: liczby w F011 (ATLAS), F016 (seniprutug) i F026 (predyktory).
+- Walidator: OK; ostrzeżenia study_type usunięte, pozostają ostrzeżenia claim_en.
 
 ## 2026-12-12 — sesja obszaru 9 (palenie i czynniki środowiskowe)
 - Obszar 9 wybrany jako najsłabiej pokryty: przed sesją 2 źródła (S36, S37) i 1 twierdzenie (F25), zero danych o środowisku poza paleniem.
