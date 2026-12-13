@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-12-13 — sesja obszaru 2 (mikrobiom: helminty i pasożyty jelitowe)
+- Rozszerzenie obszaru 2 o wątek helmintów/pasożytów w ZZSK/SpA (luka wykryta po sesji obszaru 5).
+- Zakres wyszukiwania: 2015-2026, bazy PubMed/PMC; DOI/PMID zweryfikowane w PubMed, weryfikacja na abstraktach oznaczona wprost w notes.
+- Nowe źródła: 10 (S97-S106).
+- Nowe twierdzenia: F071-F079 (9 rekordów; F074 null dla SpA, F077 RCT negatywny high).
+- Nowa hipoteza H6 (hipoteza higieniczna / immunomodulacja helmintami), status weak; supporting F072, F073, F075, F076, F079; contradicting F074, F077, F078. Paradoks P10: dopisano S97 (eukariotyczny komensal).
+- Istotna zmiana wniosku: pasożyty NIE są nadreprezentowane w SpA i nie wyglądają na czynnik wyzwalający; sygnał jest odwrotny (Blastocystis wiąże się z niższą kalprotektyną). Działanie przeciwzapalne widać w modelach zwierzęcych i w białkach helmintów, ale jedyne twarde RCT (w WZJG, nie w ZZSK) są negatywne, a serologia nie wiąże Toxocara ze SpA. Brak jakiegokolwiek badania interwencyjnego w axSpA.
+- Raport sesji: reports/sesja-2026-12-13-obszar-2-helminty.md.
+
 ## 2026-12-13 — sesja obszaru 5 (infekcje i mimikra molekularna)
 - Obszar 5 wybrany zgodnie z rotacją (przed sesją 2 twierdzenia F014, F015 i 4 źródła S20-S25).
 - Zakres wyszukiwania: 2015-2026 (plus kotwice historyczne), bazy PubMed/PMC; DOI/PMID zweryfikowane w PubMed, weryfikacja na abstraktach oznaczona wprost w notes.
