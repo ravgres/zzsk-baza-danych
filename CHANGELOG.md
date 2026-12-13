@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-13 — przeformułowanie celu repozytorium
+- Zmiana nie dotyczy danych (brak nowych S/F). Zmieniono framing: z „szukania wspólnego mianownika" na realny, osiągalny cel.
+- README.md: nowy tytuł („mapa dowodów, sprzeczności i hipotez") i rozpisany cel w czterech punktach (mapa dowodów, rejestr sprzeczności, rejestr hipotez z testami falsyfikacji, luki i pytania testowalne) plus sekcja „Czego baza NIE obiecuje".
+- AGENTS.md: dodano sekcję „Cel bazy"; każda sesja ma domykać się wkładem w cel (test falsyfikacji albo jawna luka/pytanie testowalne).
+- Uzasadnienie: sam przegląd-fundament (linia 170) stwierdza, że główne ramy są już opisane, a luka dotyczy ich łącznego testowania — odkrycie nowego mianownika nie jest realistycznym celem; wartością jest rzetelna mapa sprzeczności i dobrze postawione testy falsyfikacji.
+
 ## 2026-12-13 — sesja obszaru 2 (mikrobiom: helminty i pasożyty jelitowe)
 - Rozszerzenie obszaru 2 o wątek helmintów/pasożytów w ZZSK/SpA (luka wykryta po sesji obszaru 5).
 - Zakres wyszukiwania: 2015-2026, bazy PubMed/PMC; DOI/PMID zweryfikowane w PubMed, weryfikacja na abstraktach oznaczona wprost w notes.
