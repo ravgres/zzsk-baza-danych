@@ -1,5 +1,15 @@
 # Changelog
 
+## 2026-12-13 — sesja obszaru 1 (genetyka: HLA-B27, ERAP1/ERAP2, IL23R)
+- Obszar 1 wybrany rotacyjnie jako najsłabiej pokryty (przed sesją 3 twierdzenia: F001-F003).
+- Zakres 2013-2026, PubMed/PMC; DOI/PMID zweryfikowane, weryfikacja na abstraktach. Reuse S107 (IGAS) jako źródło liczby loci.
+- Nowe źródła: 8 (S121-S128): przeglądy (Navid 2025, Wordsworth 2021, López de Castro 2018, Stadler 2024), ERAP funkcjonalne (Reeves 2014, Wiśniewski 2019), subtypy B27 (Cauli 2013, Loll 2020).
+- Nowe twierdzenia: F088-F095 (8).
+- Nowa hipoteza H7 (aberrantne właściwości HLA-B27: dimery/KIR3DL2 i misfolding/UPR), status plausible; supporting F086, F093, F094, F095; explains P1. Konkuruje z H2 (peptyd artrogenny) — obie zachowane.
+- Hipoteza H2 wzmocniona (+F090, F092, F094). Nowe pytanie testowalne Q05 (ERAP1 jako cel lekowy; cis-MR z zastrzeżeniem o epistazie z HLA-B27).
+- Istotna zmiana wniosku: po >50 latach mechanizm HLA-B27 pozostaje nierozstrzygnięty; baza trzyma teraz obie konkurencyjne szkoły (peptyd vs dimery/misfolding) jawnie, z metadanymi. PRS jest diagnostyczny, ale nie prognostyczny.
+- Raport sesji: reports/sesja-2026-12-13-obszar-1-genetyka.md.
+
 ## 2026-12-13 — sesja obszaru 6 (limfocyty T i wrodzone)
 - Obszar 6 wybrany rotacyjnie jako jeden z najsłabiej pokrytych (przed sesją 3 twierdzenia: F016-F018).
 - Zakres 2015-2026, PubMed/PMC; DOI/PMID zweryfikowane w PubMed, weryfikacja na abstraktach.
