@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-12-13 — rejestr pytań testowalnych (randomizacja mendlowska)
+- Nowy plik data/questions.jsonl i rozszerzenie tools/validate.py (walidacja Q: id, area, status, referencje S/F/H/P). Realizacja punktu 4 celu bazy.
+- Nowe pytania: Q01 (IL-23R a ZZSK, cis-MR + kolokalizacja; obszar 3, paradoks P1, F007), Q02 (palenie a ZZSK; obszar 9), Q03 (witamina D a ZZSK; obszar 9). To propozycje testów, nie wyniki.
+- Nowe źródła (zbiory danych): 6 (S107-S112): IGAS AS GWAS, GSCAN, lifetime smoking index (Wootton), SUNLIGHT 25(OH)D, UKB-PPP, deCODE. Metadane zweryfikowane w PubMed.
+- Hipotezy: H3 — test falsyfikacji uzupełniony o cis-MR/Q01 i odduplikowany (usunięto powtórzone zdanie). Brak nowych twierdzeń F.
+- README i SCHEMA: opis rejestru questions.jsonl.
+- Istotna zmiana: baza ma teraz jawne, wykonalne pytania przyczynowe do rozstrzygnięcia na publicznych GWAS, zamiast ogólnego postulatu "łącznego testowania".
+- Raport sesji: reports/sesja-2026-12-13-pytania-testowalne-mr.md.
+
 ## 2026-12-13 — przeformułowanie celu repozytorium
 - Zmiana nie dotyczy danych (brak nowych S/F). Zmieniono framing: z „szukania wspólnego mianownika" na realny, osiągalny cel.
 - README.md: nowy tytuł („mapa dowodów, sprzeczności i hipotez") i rozpisany cel w czterech punktach (mapa dowodów, rejestr sprzeczności, rejestr hipotez z testami falsyfikacji, luki i pytania testowalne) plus sekcja „Czego baza NIE obiecuje".

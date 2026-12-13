@@ -47,3 +47,6 @@ Pola: id (H1), name_pl, statement_pl, explains [P1,P2], fails_to_explain [P3], a
 
 ## paradoxes.jsonl
 Pola: id (P1), paradox_pl, resolution_pl, sources [S01], status (open|resolved|refuted), updated_at.
+
+## questions.jsonl
+Rejestr pytań testowalnych: proponowane testy, nie wyniki. Pola: id (Q01), area (1-10), type (np. mendelian_randomization), question_pl, question_en, exposure_pl, outcome_pl, instruments_pl, design_pl, interpretation_pl (co znaczy wynik dodatni i co zerowy), data_sources [S..] (publiczne zbiory/GWAS), relates_hypotheses [H..], relates_claims [F..], relates_paradoxes [P..], caveats_pl (ograniczenia, plejotropia, moc), status (open|answered|dropped), checked_at, notes. Walidator sprawdza unikalność id, area 1-10, status oraz istnienie wszystkich referencji S/F/H/P.

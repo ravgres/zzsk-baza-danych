@@ -17,6 +17,7 @@ Realistyczny, osiągalny cel: utrzymywać rzetelną, wersjonowaną **mapę dowod
 2. `data/claims.jsonl` — pojedyncze twierdzenia maszynowo czytelne, jedno na linię.
 3. `data/hypotheses.jsonl` — rejestr hipotez H1-H5 i kolejnych.
    `data/paradoxes.jsonl` — rejestr paradoksów P1-P12 i kolejnych.
+   `data/questions.jsonl` — rejestr pytań testowalnych (Q01+): proponowane testy (np. randomizacja mendlowska na publicznych GWAS) z projektem, źródłem danych i interpretacją wyniku. To propozycje badań, nie wyniki.
 4. `data/sources.jsonl` — źródła S01-S45 i kolejne, z DOI/PMID.
 5. `SCHEMA.md` — format rekordów i oceny dowodów.
 6. `METHODS.md` — strategia wyszukiwania i kryteria włączania.
