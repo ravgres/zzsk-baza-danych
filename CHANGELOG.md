@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-12-13 — sesja obszaru 6 (limfocyty T i wrodzone)
+- Obszar 6 wybrany rotacyjnie jako jeden z najsłabiej pokrytych (przed sesją 3 twierdzenia: F016-F018).
+- Zakres 2015-2026, PubMed/PMC; DOI/PMID zweryfikowane w PubMed, weryfikacja na abstraktach.
+- Nowe źródła: 8 (S113-S120), w tym 2 metaanalizy (Su 2022, Liu 2021) i duże badanie epistazy KIR-HLA (Hanson 2020).
+- Nowe twierdzenia: F080-F087 (8). Napięcie zachowane: MAIT aktywowane we krwi/stawie (F082, F083) vs niezmienione w zapalonym jelicie, gdzie dominują γδ-hi (F085).
+- Hipotezy: H1 (+F080, F084), H2 (+F087, TRBV9 w płynie stawowym), H3 (+F082, F085 — filar IL-17 niezależnego od IL-23). Nowe pytanie testowalne Q04 (kolokalizacja GWAS AS z eQTL komórek wrodzonych typu 17).
+- Istotna zmiana wniosku: IL-17 w ZZSK pochodzi z wielu źródeł (Th17, MAIT, γδ, ILC3), a dominujące źródło zależy od przedziału (krew/jelito/przyczep) — co spójnie tłumaczy nieskuteczność anty-IL-23 osiowo i utrudnia „jednokomórkowe" wyjaśnienie.
+- Raport sesji: reports/sesja-2026-12-13-obszar-6-limfocyty.md.
+
 ## 2026-12-13 — rejestr pytań testowalnych (randomizacja mendlowska)
 - Nowy plik data/questions.jsonl i rozszerzenie tools/validate.py (walidacja Q: id, area, status, referencje S/F/H/P). Realizacja punktu 4 celu bazy.
 - Nowe pytania: Q01 (IL-23R a ZZSK, cis-MR + kolokalizacja; obszar 3, paradoks P1, F007), Q02 (palenie a ZZSK; obszar 9), Q03 (witamina D a ZZSK; obszar 9). To propozycje testów, nie wyniki.
