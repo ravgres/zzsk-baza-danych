@@ -2,8 +2,11 @@
 
 Pracujesz nad bazą badań o ZZSK. Przeczytaj najpierw README.md, SCHEMA.md i METHODS.md oraz najnowszy raport w reports/ (fundament: reports/przeglad-badan-zzsk-2026-12-12.md) oraz rejestry data/claims.jsonl, data/sources.jsonl, data/hypotheses.jsonl i data/paradoxes.jsonl.
 
+## Cel bazy
+Cel realny, nie „odkrycie przyczyny ZZSK": utrzymać rzetelną mapę dowodów, rejestr sprzeczności, rejestr hipotez z testami falsyfikacji oraz jawną listę luk i pytań testowalnych (w tym możliwych do sprawdzenia na danych publicznych, np. randomizacja mendlowska na GWAS). Nie ogłaszamy nowego wspólnego mianownika; główne ramy są już opisane w literaturze, a luka dotyczy ich łącznego testowania.
+
 ## Zadanie sesji
-Wybierz jeden obszar z dziesięciu w indeksie bazy, rotacyjnie, i pogłęb go o nowe, rzetelne badania. Nie dubluj źródeł S ani twierdzeń F.
+Wybierz jeden obszar z dziesięciu w indeksie bazy, rotacyjnie, i pogłęb go o nowe, rzetelne badania. Nie dubluj źródeł S ani twierdzeń F. Każdą sesję domykaj wkładem w cel bazy: zaktualizuj rejestr hipotez i dopisz lub doprecyzuj przynajmniej jeden test falsyfikacji albo jedną jawną lukę/pytanie testowalne.
 
 ## Reguły twarde
 1. Każde nowe twierdzenie: rekord w data/claims.jsonl zgodny ze SCHEMA.md, ze źródłem w data/sources.jsonl.

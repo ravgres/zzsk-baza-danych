@@ -1,9 +1,16 @@
-# ZZSK — baza badań i wspólny mianownik
+# ZZSK — mapa dowodów, sprzeczności i hipotez
 
 Długoterminowa, wersjonowana baza wiedzy o zesztywniającym zapaleniu stawów kręgosłupa (ZZSK, ankylosing spondylitis, axial spondyloarthritis). Zaprojektowana tak, żeby mógł ją przetwarzać inny model AI albo człowiek bez znajomości historii rozmów.
 
 ## Cel
-Mapa faktów, paradoksów i hipotez łączących genetykę, mikrobiom, układ odpornościowy, biomechanikę przyczepów, kostnienie i odpowiedź na leki. Szukanie wspólnego mianownika bez ogłaszania nowości, której literatura nie potwierdza.
+Realistyczny, osiągalny cel: utrzymywać rzetelną, wersjonowaną **mapę dowodów, sprzeczności i hipotez** o ZZSK — tak uporządkowaną, żeby dało się na niej testować, a nie żeby ogłaszać odkrycia. Baza łączy genetykę, mikrobiom, układ odpornościowy, biomechanikę przyczepów, kostnienie i odpowiedź na leki i ma dawać cztery konkretne rzeczy:
+
+1. **Mapa dowodów** — fakty i korelacje z populacją, miarą efektu, przedziałem ufności, oceną pewności i źródłem (DOI/PMID).
+2. **Rejestr sprzeczności** — rozbieżne wyniki trzymane obok siebie z metadanymi metody; sprzeczność jest tu produktem, nie błędem do uśrednienia.
+3. **Rejestr hipotez z testami falsyfikacji** — dla każdej hipotezy: co ją wzmacnia, co osłabia i jaki konkretny eksperyment by ją rozstrzygnął.
+4. **Luki i pytania testowalne** — jawna lista tego, czego nie wiemy, w tym pytań, na które dałoby się odpowiedzieć na danych publicznych (np. randomizacja mendlowska na GWAS).
+
+**Czego baza NIE obiecuje:** nie odkryjemy tu przyczyny ZZSK ani nie ogłosimy nowego „wspólnego mianownika". Przegląd-fundament (`reports/przeglad-badan-zzsk-2026-12-12.md`) pokazuje, że główne ramy są już opisane w literaturze, a realna luka dotyczy ich **łącznego testowania**. Jeśli z danych wyłoni się wzorzec, musi być albo już opisany w literaturze (z nazwiskiem i rokiem), albo oznaczony jako otwarta hipoteza z testem falsyfikacji — nigdy jako „odkrycie".
 
 ## Jak czytać
 1. `reports/` — raporty przeglądowe z datą, fundament: `reports/przeglad-badan-zzsk-2026-12-12.md`.
