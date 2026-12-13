@@ -27,13 +27,22 @@ def load(name):
     return rows
 
 
+def load_optional(name):
+    path = ROOT / "data" / name
+    if not path.exists():
+        return []
+    return load(name)
+
+
 claims = load("claims.jsonl")
 sources = load("sources.jsonl")
 hypotheses = load("hypotheses.jsonl")
 paradoxes = load("paradoxes.jsonl")
+questions = load_optional("questions.jsonl")
 source_ids = {s["id"] for s in sources}
 claim_ids = {c["id"] for c in claims}
 paradox_ids = {p["id"] for p in paradoxes}
+hypothesis_ids = {h["id"] for h in hypotheses}
 
 for c in claims:
     for s in c.get("sources", []):
@@ -67,7 +76,25 @@ for s in sources:
     if s.get("study_type") is None:
         warnings.append(f"{s['id']}: study_type do ustalenia")
 
-print(f"claims={len(claims)} sources={len(sources)} hypotheses={len(hypotheses)} paradoxes={len(paradoxes)}")
+for q in questions:
+    if q.get("area") not in range(1, 11):
+        errors.append(f"{q['id']}: area poza 1-10")
+    if q.get("status") not in {"open", "answered", "dropped"}:
+        errors.append(f"{q['id']}: nieprawidłowy status")
+    for s in q.get("data_sources", []):
+        if s not in source_ids:
+            errors.append(f"{q['id']}: źródło {s} nie istnieje w sources.jsonl")
+    for ref in q.get("relates_claims", []):
+        if ref not in claim_ids:
+            errors.append(f"{q['id']}: twierdzenie {ref} nie istnieje w claims.jsonl")
+    for ref in q.get("relates_hypotheses", []):
+        if ref not in hypothesis_ids:
+            errors.append(f"{q['id']}: hipoteza {ref} nie istnieje w hypotheses.jsonl")
+    for ref in q.get("relates_paradoxes", []):
+        if ref not in paradox_ids:
+            errors.append(f"{q['id']}: paradoks {ref} nie istnieje w paradoxes.jsonl")
+
+print(f"claims={len(claims)} sources={len(sources)} hypotheses={len(hypotheses)} paradoxes={len(paradoxes)} questions={len(questions)}")
 for w in warnings:
     print(f"WARN {w}")
 for e in errors:
