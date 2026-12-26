@@ -1,5 +1,15 @@
 # Changelog
 
+## 2026-12-19 — sesja obszaru 8 (ból: komponent nocyplastyczny, fibromialgia, sensytyzacja)
+- Obszar 8 wybrany jako najsłabiej pokryty (przed sesją 2 twierdzenia: F023, F024). Stan main przed sesją: claims=95, sources=128, hypotheses=7, paradoxes=12, questions=5 (po PR #8 i #9); brak otwartych PR.
+- Zakres 2020-2026, PubMed/PMC; DOI/PMID zweryfikowane w PubMed, weryfikacja na abstraktach. Wyjątek: S135 bez PMID (odnotowane w rejestrze); DOI S129 uzupełnione przy wgraniu 2026-12-26.
+- Nowe źródła: 11 (S129-S139), w tym 3 metaanalizy (Salieva 2026 CSI, Jones 2020 FM, Adams 2023 walidacja CSI) i 2 kohorty podłużne (DESIR, BSRBR-AS). F023 uzupełnione o S130.
+- Nowe twierdzenia: F096-F106 (11; F106 contested — synteza zależności częstości od narzędzia).
+- Nowy paradoks P13 (częstość komponentu nocyplastycznego 9-48,5% zależnie od narzędzia; CSI słabo koreluje z QST). P8 uzupełniony o S129, S134, S135.
+- Hipoteza H5: supporting dopisane F096, F097, F099-F102, F105, F106; pierwsze contradicting: F103 (FM ustępuje po TNFi, OR 3,86) i F104 (CSI mierzy głównie konstrukty psychologiczne). Treść i test falsyfikacji przepisane; status nadal plausible. Nowe pytanie testowalne Q06 (fenotyp nocyplastyczny a objawy resztkowe po kontroli zapalenia; wymaga CSI+QST+MRI w czasie).
+- Istotna zmiana wniosku: ból resztkowy jest częsty i w dużej części niezapalny, ale „sensytyzacja” nie jest jedną liczbą — częstość zależy kilkukrotnie od narzędzia, CSI nie dowodzi sensytyzacji neuronów, a fenotyp FM bywa odwracalny z leczeniem przeciwzapalnym.
+- Raport sesji: reports/sesja-2026-12-19-obszar-8-bol.md. Pakiet przygotowany 2026-12-19, wgrany na main 2026-12-26 po ponownej weryfikacji main (bez zmian, be605c4), otwartych PR (brak) i wybranych DOI/PMID w PubMed.
+
 ## 2026-12-13 — sesja obszaru 1 (genetyka: HLA-B27, ERAP1/ERAP2, IL23R)
 - Obszar 1 wybrany rotacyjnie jako najsłabiej pokryty (przed sesją 3 twierdzenia: F001-F003).
 - Zakres 2013-2026, PubMed/PMC; DOI/PMID zweryfikowane, weryfikacja na abstraktach. Reuse S107 (IGAS) jako źródło liczby loci.
