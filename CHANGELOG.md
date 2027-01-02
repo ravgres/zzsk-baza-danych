@@ -1,5 +1,15 @@
 # Changelog
 
+## 2027-01-02 — sesja obszaru 10 (leczenie i biomarkery)
+- Obszar 10 wybrany jako najsłabiej pokryty (przed sesją 3 twierdzenia: F026-F028). Stan main przed sesją: claims=106, sources=139, hypotheses=7, paradoxes=13, questions=6; brak otwartych PR.
+- Zakres głównie 2015-2026, PubMed/PMC; DOI/PMID zweryfikowane w PubMed, weryfikacja na abstraktach.
+- Nowe źródła: 12 (S140-S151), w tym 3 RCT JAKi (SELECT-AXIS 1/2, tofacitinib), TICOSPA, ENRADAS, 4 metaanalizy (tapering, redukcja dawki, NMA 2026, drug survival), kohorta koreańska 2026 drugiej linii i rekomendacje ASAS-EULAR 2022.
+- Nowe twierdzenia: F107-F117 (11; contested: F109, F113, F114, F117).
+- Nowy paradoks P14 (równy sufit klas vs heterogeniczność jednostkowa bez biomarkera wyboru). Nowe pytanie testowalne Q07 (pierwotne vs wtórne niepowodzenie TNFi a zmiana mechanizmu vs cyklowanie).
+- Hipoteza H3: supporting dopisane F107, F108, F109; test falsyfikacji uzupełniony o Q07; status nadal leading.
+- Istotna zmiana wniosku: trzy klasy (TNFi, IL-17i, JAKi) mają wspólny sufit ASAS40 ok. 40-52% i brak dowodzonej hierarchii (NMA 2026); tapering TNFi zwiększa rzuty (OR 1,60); T2T w TICOSPA nieistotne w głównym punkcie; po pierwotnym niepowodzeniu TNFi zmiana mechanizmu może być lepsza niż cyklowanie (sygnał obserwacyjny 2026, do testu w Q07).
+- Raport sesji: reports/sesja-2027-01-02-obszar-10-leczenie-biomarkery.md.
+
 ## 2026-12-19 — sesja obszaru 8 (ból: komponent nocyplastyczny, fibromialgia, sensytyzacja)
 - Obszar 8 wybrany jako najsłabiej pokryty (przed sesją 2 twierdzenia: F023, F024). Stan main przed sesją: claims=95, sources=128, hypotheses=7, paradoxes=12, questions=5 (po PR #8 i #9); brak otwartych PR.
 - Zakres 2020-2026, PubMed/PMC; DOI/PMID zweryfikowane w PubMed, weryfikacja na abstraktach. Wyjątek: S135 bez PMID (odnotowane w rejestrze); DOI S129 uzupełnione przy wgraniu 2026-12-26.
